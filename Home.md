@@ -1,4 +1,5 @@
 The Maze Walker Wiki.
+[Itch.io Page](https://thatguytm.itch.io/mazewalker)
 
 ***
 
