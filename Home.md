@@ -1,1 +1,2 @@
-Welcome to the Maze-Walker-Source-Code wiki!
+The Maze Walker Wiki.
+
