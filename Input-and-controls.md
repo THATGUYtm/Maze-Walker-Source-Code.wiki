@@ -12,10 +12,12 @@
 * Pause - Escape
 * Reset Level - Enter
 * Exit - Delete
+* Framerate Toggle - F
 ### In Menus
 * Up - W, Up arrow
 * Down - S, Down arrow
 * Menu Select - Enter, Space
+* Back - Escape
 
 ***
 
@@ -32,3 +34,4 @@
 * Up - D-pad Up, Analog Stick Up
 * Down - D-pad Down, Analog Stick Down
 * Menu Select - A, Right Middle Controller Button
+* Back  - B
