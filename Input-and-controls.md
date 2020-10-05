@@ -1,4 +1,7 @@
 # Input and Controls
+
+***
+
 ## Keyboard
 ### In Game
 * Up - W, Up arrow
@@ -13,6 +16,9 @@
 * Up - W, Up arrow
 * Down - S, Down arrow
 * Menu Select - Enter, Space
+
+***
+
 ## Joystick
 ### In Game
 * Up - D-pad Up, Analog Stick Up
